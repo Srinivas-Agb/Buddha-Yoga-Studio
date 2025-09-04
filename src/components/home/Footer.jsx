@@ -36,7 +36,7 @@ const Footer = () => {
           </ul>
         <div className="lower-text">Privacy Policy | Terms & Conditions</div>
         <div className="bar"></div>
-        <div>© Copyright © 2020 The Yoga Institute Delhi. All rights reserved.</div>
+        <div>© Copyright © 2025  Buddha Yoga Studio, Vanasthalipuram. All rights reserved.</div>
       </section>
     </>
   );

@@ -12,7 +12,7 @@ const Hero = () => {
           </div>
           <div className="head animate">
             <p>
-              Find Your Inner Peace at <br /> Buddha Yoga Studios
+              Find Your Inner Peace at <br /> Buddha Yoga Studio
             </p>
           </div>
           <div className="body animate">

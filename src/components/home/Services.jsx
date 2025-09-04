@@ -46,7 +46,7 @@ const Services = () => {
         <section className="inner">
           {/* <img src={logo} className="logo" alt="" /> */}
           <div className="carousel">
-            <div className="carousel-ratio-wrapper">
+            <div className="carousel-ratio-wrapper"> 
               <div className="carousel-container">
                 {slides.map((slide, index) => (
                   <div

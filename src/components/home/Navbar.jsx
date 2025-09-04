@@ -27,23 +27,21 @@ const Navbar = () => {
   };
 
 
-  useEffect(() => {
-    const handleScroll = () => {
-      if (window.scrollY > 50) {
-        setScrolled(true);
-      } else {
-        setScrolled(false);
-      }
-    };
-    
-    window.addEventListener('scroll', handleScroll);
-    return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
+useEffect(() => {
+  const onScroll = () => setScrolled(window.scrollY >50);
+
+  onScroll(); // ✅ run once on mount to set the correct initial state
+  window.addEventListener('scroll', onScroll, { passive: true });
+
+  return () => window.removeEventListener('scroll', onScroll);
+}, []);
+
+
   
 return (
   <section className={`navbar ${scrolled ? 'scrolled' : ''}`}>
     <section className='inner'>
-      {scrolled && <img src={img1} alt="Logo" className="logo" />}
+      { <img src={img1} alt="Logo" className="logo" />}
       <div className='hamburger' onClick={toggleMenu}>
         <span className='hamburger-line'></span>
         <span className='hamburger-line'></span>
